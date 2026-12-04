@@ -1,0 +1,10 @@
+{
+  "appId": "com.attendance.manager.app",
+  "appName": "إدارة الحضور",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#0B1F3A",
+    "allowMixedContent": true
+  }
+}
